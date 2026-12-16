@@ -60,7 +60,6 @@ lib.rs (CommonError, re-exports)
   ├─ concurrency (Soroban-specific concurrent access)
   │  └─ vector_clock (causal ordering)
   │      └─ conflict_resolver (merge strategies)
-  │          └─ operational_transform (OT rewriting)
   │
   ├─ migration (contract upgrade framework)
   │  └─ versioned_storage (lazy-migration wrapper)
