@@ -13,12 +13,9 @@ Welcome to the RetinaX documentation. This index groups every guide by the audie
 - [Storage Key Conventions](storage-key-conventions.md) — Rules for naming and checking Soroban storage keys.
 - [Error Codes](error-codes.md) — Canonical contract error codes and their meanings.
 - [Error Handling](error-handling.md) — Error propagation and handling patterns for contracts.
-- [Error Scenarios](error_scenarios.md) — Example failure scenarios and expected contract responses.
-- [Testing Guide](testing.md) — Contract test layout and day-to-day testing commands.
 - [Testing Strategy](testing-strategy.md) — Test strategy, quality gates, and CI expectations.
 - [Fuzzing](fuzzing.md) — Fuzzing setup and targets for contract robustness.
 - [Property Testing](property-testing.md) — Property-based testing guidance for invariants.
-- [Performance](performance.md) — Performance measurement and optimization guidance.
 - [Gas Budget](gas-budget.md) — Gas budget expectations and cost-control techniques.
 - [Website Development Guide](website-dev-guide.md) — Local website tooling, tests, and deployment notes.
 - [Smart Contract Contributing](smart-contract-contributing.md) — Rust contribution workflow for smart contracts.
@@ -56,7 +53,6 @@ Welcome to the RetinaX documentation. This index groups every guide by the audie
 - [Development Environment](onboarding/dev-environment.md) — Local environment setup for Rust, Node, and off-chain tools.
 - [First Contribution](onboarding/first-contribution.md) — Step-by-step first contribution checklist.
 - [Good First Issue Guide](onboarding/good-first-issues.md) — How to choose and claim a starter issue.
-- [Onboarding Glossary](onboarding/glossary.md) — Onboarding glossary for project and tooling terms.
 - [Makefile Reference](onboarding/makefile-reference.md) — Reference for available Makefile targets.
 
 ## Integrators
@@ -88,7 +84,6 @@ Welcome to the RetinaX documentation. This index groups every guide by the audie
 - [Integration Troubleshooting](integration/troubleshooting.md) — Common integration failures and fixes.
 - [Integrators Guide](integrators.md) — Practical guidance for client and service integrators.
 - [ZK Integration Guide](zk-integration-guide.md) — Step-by-step ZK proof integration workflow.
-- [ZK Integration Reference](ZK_INTEGRATION.md) — Detailed ZK integration architecture and proof formats.
 - [Data Portability](data-portability.md) — Export and portability flows for patient data.
 - [Appointment Scheduling](appointment-scheduling.md) — Scheduling integration patterns for clinics.
 - [EMR Integration](emr-integration.md) — EMR system connectivity and data mapping.
@@ -108,12 +103,8 @@ Welcome to the RetinaX documentation. This index groups every guide by the audie
 - [Access Control Operations](runbook/access-control-ops.md) — Operational access-control changes and reviews.
 - [Deployment Runbook](runbook/deployment.md) — Step-by-step deployment procedure.
 - [Upgrade Runbook](runbook/upgrades.md) — Safe contract upgrade procedure.
-- [Deployment Guide](deployment.md) — Deployment targets, identities, and release commands.
 - [Deployment Security](deployment-security.md) — Deployment key handling and operational security.
-- [Operations Guide](operations.md) — Day-to-day operational tasks and cost allocation.
-- [Monitoring](monitoring.md) — Metrics, logs, and service health expectations.
-- [Upgrade Procedures](upgrade_procedures.md) — Versioned migration and upgrade steps.
-- [Incident Response Plan](incident-response-plan.md) — Planning and communication for production incidents.
+- [Operations Guide](operations.md) — Backups, restore, troubleshooting and performance tuning.
 - [Emergency Protocol](emergency-protocol.md) — Emergency pause and recovery protocol.
 - [Emergency Contacts](emergency-contacts.md) — Escalation contacts for urgent incidents.
 - [Release Management](release-management.md) — Release planning, tagging, and rollout process.
@@ -121,7 +112,6 @@ Welcome to the RetinaX documentation. This index groups every guide by the audie
 
 ## Auditors
 
-- [Security Model](security.md) — Security assumptions, controls, and trust boundaries.
 - [Security Home](security/README.md) — Entry point for security documentation.
 - [Access Control Matrix](security/access-control-matrix.md) — Role and permission matrix for contracts.
 - [Contract Security Profiles](security/contract-profiles.md) — Security profile for each contract.
@@ -132,7 +122,6 @@ Welcome to the RetinaX documentation. This index groups every guide by the audie
 - [Security Audit Checklist](security-audit-checklist.md) — Checklist for audit readiness and review.
 - [Audit Logging](audit-logging.md) — Immutable audit trail design and verification.
 - [Timestamp Assumptions](TIMESTAMP_ASSUMPTIONS.md) — Time-source assumptions and related risks.
-- [Post-Quantum Migration Tracking](POST_QUANTUM_MIGRATION_TRACKING.md) — Status and roadmap for post-quantum ZK migration.
 - [Post-Quantum ZK Research](post-quantum-zk-research.md) — Research notes on post-quantum proof systems.
 - [Access Control Architecture](access-control-architecture.md) — Detailed access-control architecture and RBAC design.
 - [Compliance Home](compliance/README.md) — Entry point for regulatory and compliance documentation.

@@ -41,6 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Orphaned tests written against APIs that do not exist: `common/src/keys_test.rs`, `vision_records/src/test_meta_tx.rs` and `zk_verifier/src/test.rs`. `verify_batch` (#470) was never implemented, so its unused `MAX_BATCH_SIZE` constant, the unused `rand` dev-dependency and `docs/zk_verifier.md` are removed too.
 - `.github/workflows/pages.yml`: GitHub Pages is not enabled and the website deploys through Vercel.
 - Unused test helpers and the unused `MIN_DURATION_SECONDS` constant in `vision_records`.
+- Duplicate docs, merged into one canonical page each: `deployment.md`, `upgrade_procedures.md`, `monitoring.md` and `incident-response-plan.md` (into `docs/runbook/`), `error_scenarios.md` (`error-handling.md`), `ZK_INTEGRATION.md` (`zk-integration-guide.md`), `POST_QUANTUM_MIGRATION_TRACKING.md` (`post-quantum-zk-research.md`), `testing.md` (`testing-strategy.md`), `security.md` (`security/overview.md`), `performance.md` (`gas-budget.md`) and `onboarding/glossary.md` (`GLOSSARY.md`).
 
 ### Changed
 
